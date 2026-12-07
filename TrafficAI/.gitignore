@@ -1,0 +1,45 @@
+# Datasets
+data/
+datasets/
+kagglehub/
+*.cache
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.engine
+
+# Training outputs
+runs/
+checkpoints/
+weights/
+logs/
+wandb/
+
+# Videos and archives
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar
+*.gz
+
+# Python environment
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+kaggle.json
+*.pem
+*.key
+
+# Editor settings
+.vscode/
+.idea/
